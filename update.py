@@ -44,8 +44,11 @@ def probe(item):
         p=subprocess.run(["ffprobe","-v","error","-rw_timeout","8000000","-select_streams","v:0","-show_entries","stream=width,height","-of","json",url],capture_output=True,text=True,timeout=18)
         streams=json.loads(p.stdout).get("streams",[])
         if p.returncode==0 and streams and streams[0].get("width",0)>0:
-            q=subprocess.run(["ffmpeg","-nostdin","-v","error","-rw_timeout","8000000","-i",url,"-map","0:v:0","-t","8","-f","null","-"],capture_output=True,timeout=25)
-            if q.returncode==0: return item,streams[0].get("height",0)
+            q=subprocess.run(["ffmpeg","-nostdin","-hide_banner","-v","error","-xerror","-rw_timeout","8000000","-i",url,"-map","0:v:0","-map","0:a:0?","-t","10","-progress","pipe:1","-nostats","-f","null","-"],capture_output=True,text=True,timeout=35)
+            frames=[int(v) for v in re.findall(r"(?m)^frame=(\d+)\s*$",q.stdout)]
+            times=[int(v) for v in re.findall(r"(?m)^out_time_us=(\d+)\s*$",q.stdout)]
+            if q.returncode==0 and max(frames,default=0)>=20 and max(times,default=0)>=9000000 and "progress=end" in q.stdout:
+                return item,streams[0].get("height",0)
     except Exception: pass
     return None
 def channel_key(item):
@@ -75,20 +78,14 @@ def main():
     report=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         for candidate,result in zip(items,pool.map(probe,items)):
-            report.append({"channel":candidate[1],"group":candidate[0],"status":"decoded" if result else "failed_or_geo_restricted"})
+            report.append({"channel":candidate[1],"group":candidate[0],"status":"decoded_10s" if result else "failed_or_geo_restricted"})
             if not result: continue
             item,h=result
             key=channel_key(item)
             if key not in best or h>best[key][1]: best[key]=(item,h)
     Path("test-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
-    # Keep geographically marked Croatian public channels as unverified candidates.
-    for item in items:
-        cat,name,ident,line,url=item
-        if cat=="01 Hrvatska" and re.match(r"^HRT\s*[1-4]\b",name,re.I) and ("Ⓖ" in name or "geo" in name.lower()):
-            key=item[2].split("@")[0].lower() or item[1].lower()
-            if key not in best:
-                best[key]=(("00 HRT - lokalno neprovjereno",name,ident,line,url),0)
-    if not best: raise SystemExit("No working channels; keeping previous playlist")
+    # Strict mode: never publish a candidate that did not pass this run.
+    if not items: raise SystemExit("No candidates downloaded; refresh failed")
     out=["#EXTM3U"]
     for (cat,name,ident,line,url),h in sorted(best.values(),key=lambda x:(x[0][0],x[0][1].lower())):
         if 'group-title="' in line: line=re.sub(r'group-title="[^"]*"','group-title="'+cat+'"',line)
@@ -96,5 +93,5 @@ def main():
             head,sep,tail=line.partition(","); line=head+' group-title="'+cat+'"'+sep+tail
         out.extend([line,url])
     Path("playlist.m3u").write_text("\n".join(out)+"\n",encoding="utf-8")
-    print("Published:",len(best),"of",len(items),"including explicitly marked unverified HRT candidates")
+    print("Published:",len(best),"of",len(items),"all passed decoding test")
 if __name__=="__main__": main()
