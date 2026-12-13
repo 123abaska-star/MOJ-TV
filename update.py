@@ -1,0 +1,71 @@
+import urllib.request, re, subprocess, concurrent.futures, json
+from pathlib import Path
+SOURCES=["https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u","https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"]
+REG={"hr":"01 Hrvatska","ba":"02 Regija","rs":"02 Regija","si":"02 Regija","me":"02 Regija","mk":"02 Regija"}
+CATS={"movie":"03 Filmovi","series":"03 Filmovi","history":"04 Povijest","documentary":"05 Dokumentarci","fashion":"06 Moda","lifestyle":"06 Moda","cooking":"07 Kuhanje","food":"07 Kuhanje","travel":"08 Putovanja","sport":"09 Sport","auto":"10 Ostalo","science":"10 Ostalo","nature":"05 Dokumentarci","news":"11 Vijesti"}
+def get(url):
+    with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"MOJ-TV/1.0"}),timeout=30) as r:
+        return r.read(20000000).decode("utf-8-sig","replace")
+def attr(line,key):
+    m=re.search(r'\b'+key+r'="([^"]*)"',line)
+    return m.group(1) if m else ""
+def entries(data):
+    line=""
+    for s in data.splitlines():
+        s=s.strip()
+        if s.startswith("#EXTINF:"): line=s
+        elif s.startswith(("http://","https://")) and line:
+            yield line,s
+            line=""
+def select(line):
+    name=line.rsplit(",",1)[-1].strip()
+    ident=attr(line,"tvg-id")
+    group=attr(line,"group-title").lower()
+    country=ident.rsplit(".",1)[-1].lower()
+    if any(x in (group+" "+name.lower()) for x in ["adult","xxx","porn"]): return None
+    if re.search(r'\b(hbo|arena sport|sport klub|maxsport|cinestar|sky sports|bein sports)\b',name,re.I): return None
+    if country in REG: cat=REG[country]
+    elif any(x in group for x in ["croatia","croatian"]): cat=REG["hr"]
+    elif any(x in group for x in ["bosnia","serbia","slovenia","montenegro","macedonia"]): cat=REG["ba"]
+    else:
+        cat=next((v for k,v in CATS.items() if k in group),None)
+        if not cat: return None
+        lang=attr(line,"tvg-language").lower()
+        if lang and not any(x in lang for x in ["eng","hrv","bos","srp","slv","english","croatian","serbian","bosnian"]): return None
+    return cat,name,ident
+def probe(item):
+    cat,name,ident,line,url=item
+    try:
+        p=subprocess.run(["ffprobe","-v","error","-rw_timeout","8000000","-select_streams","v:0","-show_entries","stream=width,height","-of","json",url],capture_output=True,text=True,timeout=18)
+        streams=json.loads(p.stdout).get("streams",[])
+        if p.returncode==0 and streams and streams[0].get("width",0)>0:
+            return item,streams[0].get("height",0)
+    except Exception: pass
+    return None
+def main():
+    items=[]; seen=set()
+    for source in SOURCES:
+        try:
+            for line,url in entries(get(source)):
+                s=select(line)
+                if s and url not in seen:
+                    seen.add(url); items.append((*s,line,url))
+        except Exception as e: print(source,e)
+    items.sort(key=lambda i:(i[0],i[1].lower()))
+    best={}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+        for result in pool.map(probe,items):
+            if not result: continue
+            item,h=result
+            key=item[2].lower() or item[1].lower()
+            if key not in best or h>best[key][1]: best[key]=(item,h)
+    if not best: raise SystemExit("No working channels; keeping previous playlist")
+    out=["#EXTM3U"]
+    for (cat,name,ident,line,url),h in sorted(best.values(),key=lambda x:(x[0][0],x[0][1].lower())):
+        if 'group-title="' in line: line=re.sub(r'group-title="[^"]*"','group-title="'+cat+'"',line)
+        else:
+            head,sep,tail=line.partition(","); line=head+' group-title="'+cat+'"'+sep+tail
+        out.extend([line,url])
+    Path("playlist.m3u").write_text("\n".join(out)+"\n",encoding="utf-8")
+    print("Working:",len(best),"of",len(items))
+if __name__=="__main__": main()
