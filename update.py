@@ -68,6 +68,13 @@ def main():
             key=item[2].split("@")[0].lower() or item[1].lower()
             if key not in best or h>best[key][1]: best[key]=(item,h)
     Path("test-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+    # Keep geographically marked Croatian public channels as unverified candidates.
+    for item in items:
+        cat,name,ident,line,url=item
+        if cat=="01 Hrvatska" and re.match(r"^HRT\s*[1-4]\b",name,re.I) and "Ⓖ" in name:
+            key=item[2].split("@")[0].lower() or item[1].lower()
+            if key not in best:
+                best[key]=(("00 HRT - lokalno neprovjereno",name,ident,line,url),0)
     if not best: raise SystemExit("No working channels; keeping previous playlist")
     out=["#EXTM3U"]
     for (cat,name,ident,line,url),h in sorted(best.values(),key=lambda x:(x[0][0],x[0][1].lower())):
