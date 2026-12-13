@@ -117,7 +117,7 @@ def main():
     print("Selected",len(items),"candidates from",len(SOURCES),"sources",flush=True)
     best={}
     report=[]
-    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=20) as pool:
         for candidate,result in zip(items,pool.map(probe,items)):
             report.append({"channel":candidate[1],"group":candidate[0],"status":"decoded_10s" if result else "failed_or_geo_restricted"})
             if not result: continue
@@ -134,5 +134,15 @@ def main():
             head,sep,tail=line.partition(","); line=head+' group-title="'+cat+'"'+sep+tail
         out.extend([line,url])
     Path("playlist.m3u").write_text("\n".join(out)+"\n",encoding="utf-8")
+    coverage=[]
+    for target in TARGETS:
+        t=normalized(target)
+        def matches(n):
+            n=normalized(n)
+            return n==t or n.startswith(t+"hd") or n.startswith(t+"1080") or n.startswith(t+"720") or n.startswith(t+"sd")
+        found=[x for x in report if matches(x["channel"])]
+        published=any(matches(x[0][1]) for x in best.values())
+        coverage.append({"target":target,"status":"published" if published else "failed_test" if found else "no_eligible_source","candidates":len(found)})
+    Path("coverage.json").write_text(json.dumps(coverage,ensure_ascii=False,indent=2),encoding="utf-8")
     print("Published:",len(best),"of",len(items),"all passed decoding test")
 if __name__=="__main__": main()
