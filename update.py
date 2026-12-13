@@ -1,6 +1,6 @@
 import urllib.request, re, subprocess, concurrent.futures, json
 from pathlib import Path
-SOURCES=["https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u","https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"]
+SOURCES=["https://broadcastatlas.com/official.m3u","https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"]
 REG={"hr":"01 Hrvatska","ba":"02 Regija","rs":"02 Regija","si":"02 Regija","me":"02 Regija","mk":"02 Regija"}
 CATS={"movie":"03 Filmovi","series":"03 Filmovi","history":"04 Povijest","documentary":"05 Dokumentarci","fashion":"06 Moda","lifestyle":"06 Moda","cooking":"07 Kuhanje","food":"07 Kuhanje","travel":"08 Putovanja","sport":"09 Sport","auto":"10 Ostalo","science":"10 Ostalo","nature":"05 Dokumentarci","news":"11 Vijesti"}
 def get(url):
@@ -21,16 +21,19 @@ def select(line):
     name=line.rsplit(",",1)[-1].strip()
     ident=attr(line,"tvg-id")
     group=attr(line,"group-title").lower()
-    country=ident.rsplit(".",1)[-1].lower()
+    country=(attr(line,"tvg-country") or ident.split("@")[0].rsplit(".",1)[-1]).lower()
     if any(x in (group+" "+name.lower()) for x in ["adult","xxx","porn"]): return None
     if re.search(r'\b(hbo|arena sport|sport klub|maxsport|cinestar|sky sports|bein sports)\b',name,re.I): return None
-    if country in REG: cat=REG[country]
+    if country in REG:
+        if country!="hr" and re.search(r"folk|radio|estrada|jazz|rock tv|hram|zico|veseljak",name,re.I): return None
+        cat=REG[country]
     elif any(x in group for x in ["croatia","croatian"]): cat=REG["hr"]
     elif any(x in group for x in ["bosnia","serbia","slovenia","montenegro","macedonia"]): cat=REG["ba"]
     else:
-        cat=next((v for k,v in CATS.items() if k in group),None)
-        if not cat: return None
+        cat=next((v for k,v in CATS.items() if k in name.lower()),None) or next((v for k,v in CATS.items() if k in group),None)
+        if not cat or cat=="11 Vijesti": return None
         lang=attr(line,"tvg-language").lower()
+        if not lang and country not in ["us","gb","ca","au","nz","ie"] and not re.search(r"pluto|fashion|travel|documentary|history|cooking|food|sport|wild|nature",name,re.I): return None
         if lang and not any(x in lang for x in ["eng","hrv","bos","srp","slv","english","croatian","serbian","bosnian"]): return None
     return cat,name,ident
 def probe(item):
@@ -57,7 +60,7 @@ def main():
         for result in pool.map(probe,items):
             if not result: continue
             item,h=result
-            key=item[2].lower() or item[1].lower()
+            key=item[2].split("@")[0].lower() or item[1].lower()
             if key not in best or h>best[key][1]: best[key]=(item,h)
     if not best: raise SystemExit("No working channels; keeping previous playlist")
     out=["#EXTM3U"]
