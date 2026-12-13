@@ -1,6 +1,6 @@
 import urllib.request, re, subprocess, concurrent.futures, json
 from pathlib import Path
-SOURCES=["https://broadcastatlas.com/official.m3u","https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"]
+SOURCES=["https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_croatia.m3u8","https://broadcastatlas.com/official.m3u","https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"]
 REG={"hr":"01 Hrvatska","ba":"02 Regija","rs":"02 Regija","si":"02 Regija","me":"02 Regija","mk":"02 Regija"}
 CATS={"movie":"03 Filmovi","series":"03 Filmovi","history":"04 Povijest","documentary":"05 Dokumentarci","fashion":"06 Moda","lifestyle":"06 Moda","cooking":"07 Kuhanje","food":"07 Kuhanje","travel":"08 Putovanja","sport":"09 Sport","auto":"10 Ostalo","science":"10 Ostalo","nature":"05 Dokumentarci","news":"11 Vijesti"}
 def get(url):
@@ -42,7 +42,8 @@ def probe(item):
         p=subprocess.run(["ffprobe","-v","error","-rw_timeout","8000000","-select_streams","v:0","-show_entries","stream=width,height","-of","json",url],capture_output=True,text=True,timeout=18)
         streams=json.loads(p.stdout).get("streams",[])
         if p.returncode==0 and streams and streams[0].get("width",0)>0:
-            return item,streams[0].get("height",0)
+            q=subprocess.run(["ffmpeg","-nostdin","-v","error","-rw_timeout","8000000","-i",url,"-map","0:v:0","-t","8","-f","null","-"],capture_output=True,timeout=25)
+            if q.returncode==0: return item,streams[0].get("height",0)
     except Exception: pass
     return None
 def main():
@@ -50,18 +51,23 @@ def main():
     for source in SOURCES:
         try:
             for line,url in entries(get(source)):
+                if "playlist_croatia" in source and not attr(line,"tvg-country"):
+                    line=line.replace("#EXTINF:-1",'#EXTINF:-1 tvg-country="HR"',1)
                 s=select(line)
                 if s and url not in seen:
                     seen.add(url); items.append((*s,line,url))
         except Exception as e: print(source,e)
     items.sort(key=lambda i:(i[0],i[1].lower()))
     best={}
+    report=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
-        for result in pool.map(probe,items):
+        for candidate,result in zip(items,pool.map(probe,items)):
+            report.append({"channel":candidate[1],"group":candidate[0],"status":"decoded" if result else "failed_or_geo_restricted"})
             if not result: continue
             item,h=result
             key=item[2].split("@")[0].lower() or item[1].lower()
             if key not in best or h>best[key][1]: best[key]=(item,h)
+    Path("test-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
     if not best: raise SystemExit("No working channels; keeping previous playlist")
     out=["#EXTM3U"]
     for (cat,name,ident,line,url),h in sorted(best.values(),key=lambda x:(x[0][0],x[0][1].lower())):
