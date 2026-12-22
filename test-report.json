@@ -37,7 +37,7 @@
   {
     "channel": "Libertas TV",
     "group": "01 Hrvatska",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Libertas TV (1080p)",
@@ -192,7 +192,7 @@
   {
     "channel": "TV Nova (720p)",
     "group": "01 Hrvatska",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "BHT 1 Ⓖ",
@@ -727,7 +727,7 @@
   {
     "channel": "TV Hram (576p) [Not 24/7]",
     "group": "02 Regija",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "TV Jefimija (576p)",
@@ -897,7 +897,7 @@
   {
     "channel": "90s Throwback",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "ABN Bible Movies Channel (720p)",
@@ -1087,7 +1087,7 @@
   {
     "channel": "Bonanza",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Bonanza CA",
@@ -1117,7 +1117,7 @@
   {
     "channel": "Cine Amor",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Cine Familiar (1080p)",
@@ -1167,7 +1167,7 @@
   {
     "channel": "Cinecanal (1080p)",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Cinecanal Pacific (1080p)",
@@ -1317,7 +1317,7 @@
   {
     "channel": "FilmRise Forensic Files (720p) [Geo-blocked]",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "FilmRise Movies",
@@ -1327,7 +1327,7 @@
   {
     "channel": "Flicks of Fury",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "FMH Movies (1080p)",
@@ -1347,7 +1347,7 @@
   {
     "channel": "FreeTV Movies Feel Good",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "FrightFlix (720p)",
@@ -1537,7 +1537,7 @@
   {
     "channel": "Merry Christmas from Viafree DK",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Merry Christmas from Viafree NO",
@@ -1587,7 +1587,7 @@
   {
     "channel": "MovieSphere CA",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "MovieSphere Gold WFXT (1080p)",
@@ -1632,12 +1632,12 @@
   {
     "channel": "NonStop Kung Fu",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "NonStop Kung Fu DK",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "NonStop Kung Fu NO",
@@ -1687,7 +1687,7 @@
   {
     "channel": "Pluto Classic Movie Westerns",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV A La Mexicana",
@@ -1697,7 +1697,7 @@
   {
     "channel": "Pluto TV Action",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Action Movies",
@@ -1727,7 +1727,7 @@
   {
     "channel": "Pluto TV Cine Accion",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Cine Clasico",
@@ -1747,7 +1747,7 @@
   {
     "channel": "Pluto TV Cine Comedia (United States) BR",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Cine Comedia (United States) LatAm",
@@ -1757,7 +1757,7 @@
   {
     "channel": "Pluto TV Cine Comedia Romantica",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Cine Crime",
@@ -1767,7 +1767,7 @@
   {
     "channel": "Pluto TV Cine Crimen",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Cine Drama",
@@ -1792,7 +1792,7 @@
   {
     "channel": "Pluto TV Cine Familia LatAm",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Cine Inspiracao",
@@ -1807,7 +1807,7 @@
   {
     "channel": "Pluto TV Cine Romance",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Cine Romance LatAm",
@@ -1872,7 +1872,7 @@
   {
     "channel": "Pluto TV Drama",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Drama Movies",
@@ -1917,7 +1917,7 @@
   {
     "channel": "Pluto TV Filmes Acao",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Filmes Aventura",
@@ -1952,7 +1952,7 @@
   {
     "channel": "Pluto TV Harlequin NO",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Horror",
@@ -1972,7 +1972,7 @@
   {
     "channel": "Pluto TV John Wayne",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV John Wayne DK",
@@ -2037,7 +2037,7 @@
   {
     "channel": "Pluto TV Retro Crime Drama",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Romance",
@@ -2062,7 +2062,7 @@
   {
     "channel": "Pluto TV Sci-Fi CA",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Sci-Fi LatAm",
@@ -2107,7 +2107,7 @@
   {
     "channel": "Pluto TV Trending Now",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Westerns",
@@ -2127,7 +2127,7 @@
   {
     "channel": "Pluto TV Wild West DK",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Wild West NO",
@@ -2367,7 +2367,7 @@
   {
     "channel": "The Beverly Hillbillies",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "The Carol Burnett Show (1080p)",
@@ -2377,7 +2377,7 @@
   {
     "channel": "The Love Boat",
     "group": "03 Filmovi",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "The Movie Channel (720p)",
@@ -2572,7 +2572,7 @@
   {
     "channel": "Warner Channel Mexico (1080p) [Geo-blocked]",
     "group": "03 Filmovi",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Warner Channel South",
@@ -2622,7 +2622,7 @@
   {
     "channel": "2900 Happiness",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "30A Ridiculous TV",
@@ -2637,7 +2637,7 @@
   {
     "channel": "48 Hours CA",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "5 Cops",
@@ -2647,7 +2647,7 @@
   {
     "channel": "7th Heaven",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "7th Heaven DK",
@@ -2662,7 +2662,7 @@
   {
     "channel": "Acapulco Shore",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Acapulco Shore US",
@@ -2672,7 +2672,7 @@
   {
     "channel": "AFV (1080p)",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Alerte a Malibu",
@@ -2842,7 +2842,7 @@
   {
     "channel": "BET Throwbacks",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Beverly Hills 90210",
@@ -2862,7 +2862,7 @@
   {
     "channel": "Black Ink Crew",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Blue Bloods",
@@ -2882,12 +2882,12 @@
   {
     "channel": "Britain's Next Top Model NO",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "British Comedy",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Broad City",
@@ -2897,7 +2897,7 @@
   {
     "channel": "Broad City DK",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Broad City NO",
@@ -2937,7 +2937,7 @@
   {
     "channel": "Caroline in the City DK",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Caroline in the City NO",
@@ -3022,7 +3022,7 @@
   {
     "channel": "Comedy Central Animation",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Comedy Central en Espanol",
@@ -3082,7 +3082,7 @@
   {
     "channel": "CSI",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "CSI: Crime Scene Investigation",
@@ -3132,7 +3132,7 @@
   {
     "channel": "Daria",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Dark Matter TV (1080p)",
@@ -3147,12 +3147,12 @@
   {
     "channel": "Dating Naked UK DK",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Dating Naked UK NO",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Deal or No Deal (1080p)",
@@ -3187,7 +3187,7 @@
   {
     "channel": "Doctor Who Classic (1080p)",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Dog the Bounty Hunter (720p)",
@@ -3227,12 +3227,12 @@
   {
     "channel": "El Comisario",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "El encantador de perros",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Empenos a lo bestia",
@@ -3292,7 +3292,7 @@
   {
     "channel": "Farscape",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "FBoy Island",
@@ -3307,7 +3307,7 @@
   {
     "channel": "Feel Good Drama",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Frasier",
@@ -3322,7 +3322,7 @@
   {
     "channel": "Ghost Dimension",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Ghost Hunters (1080p)",
@@ -3342,7 +3342,7 @@
   {
     "channel": "Happy Days CA",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "HauntTV (1080p)",
@@ -3432,7 +3432,7 @@
   {
     "channel": "Instant Saga",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Investiga",
@@ -3447,7 +3447,7 @@
   {
     "channel": "Iron Chef",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "JAG",
@@ -3467,12 +3467,12 @@
   {
     "channel": "Jornada nas Estrelas: A Nova Geracao",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Jornada nas Estrelas: Deep Space Nine",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Jornada nas Estrelas: Voyager",
@@ -3512,7 +3512,7 @@
   {
     "channel": "Kenan & Kel",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Kenan & Kel BR",
@@ -3587,12 +3587,12 @@
   {
     "channel": "Los archivos del FBI",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Los Asesinatos de Midsomer",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Louis La Brocante",
@@ -3622,12 +3622,12 @@
   {
     "channel": "Man with a Plan DK",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Man with a Plan NO",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Married with Children",
@@ -3682,7 +3682,7 @@
   {
     "channel": "Mission Impossible",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Mission Impossible CA",
@@ -3707,7 +3707,7 @@
   {
     "channel": "More TV Crime",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "More TV Sitcoms",
@@ -3742,7 +3742,7 @@
   {
     "channel": "MTV Dating",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "MTV Dating CA",
@@ -3822,7 +3822,7 @@
   {
     "channel": "Nordisk krim fra Viaplay",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Nosey (1080p)",
@@ -3887,7 +3887,7 @@
   {
     "channel": "Pluto TV Aliens",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV American True Crime",
@@ -3932,7 +3932,7 @@
   {
     "channel": "Pluto TV Dramas Coreanos",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Dramas Coreanos Teen",
@@ -3962,7 +3962,7 @@
   {
     "channel": "Pluto TV Lives",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Military",
@@ -3997,7 +3997,7 @@
   {
     "channel": "Pluto TV Novelas de Otros Continentes",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Novelas de Venezuela",
@@ -4022,17 +4022,17 @@
   {
     "channel": "Pluto TV Series",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Series Acao",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Series Comedia",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Series Criminais",
@@ -4122,7 +4122,7 @@
   {
     "channel": "Pluto TV True Crime CA",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Wipeout",
@@ -4142,7 +4142,7 @@
   {
     "channel": "Reno 911",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Reno 911 DK",
@@ -4172,7 +4172,7 @@
   {
     "channel": "Sabrina The Teenage Witch",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Sabrina the Teenage Witch",
@@ -4187,7 +4187,7 @@
   {
     "channel": "Sabrina the Teenage Witch NO",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Scorpion",
@@ -4217,7 +4217,7 @@
   {
     "channel": "Skjonnhetsfellen Danmark",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "SNL Vault (1080p)",
@@ -4227,7 +4227,7 @@
   {
     "channel": "South Park",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "South Park Armageddon",
@@ -4262,7 +4262,7 @@
   {
     "channel": "South Park Rockin' Out NO",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "South Park: Butters Collection (Sweden)",
@@ -4277,12 +4277,12 @@
   {
     "channel": "South Park: Butters Collection (Sweden) NO",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "South Park: Cartman Collection",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "South Park: Colecao Cartman",
@@ -4312,7 +4312,7 @@
   {
     "channel": "South Park: Coleccion Kenny",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "South Park: Coleccion Kyle",
@@ -4342,22 +4342,22 @@
   {
     "channel": "South Park: Kenny Collection",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "South Park: Kyle Collection",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "South Park: Stan Collection",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "South Park: Welcome to Canada!",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Star Trek",
@@ -4382,7 +4382,7 @@
   {
     "channel": "Supernatural Drama",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Survivor (1080p)",
@@ -4422,7 +4422,7 @@
   {
     "channel": "The Challenge",
     "group": "04 Serije",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "The Challenge CA",
@@ -4627,7 +4627,7 @@
   {
     "channel": "Wild 'N Out",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Wild at Heart",
@@ -4642,7 +4642,7 @@
   {
     "channel": "Wildfire DK",
     "group": "04 Serije",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Wildfire NO",
@@ -4682,7 +4682,7 @@
   {
     "channel": "C Malayalam TV (1080p)",
     "group": "05 Povijest i kultura",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Channel One (United States)",
@@ -4842,7 +4842,7 @@
   {
     "channel": "KIIO-LD 10.4",
     "group": "05 Povijest i kultura",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "KTV 2 (1080p)",
@@ -4957,7 +4957,7 @@
   {
     "channel": "Raizal TV (1080p)",
     "group": "05 Povijest i kultura",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Saudi Thaqafiya TV (1080p)",
@@ -5337,7 +5337,7 @@
   {
     "channel": "Dossiers FBI",
     "group": "06 Dokumentarci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "EBS English (400p) [Not 24/7]",
@@ -5367,7 +5367,7 @@
   {
     "channel": "Forensic Files",
     "group": "06 Dokumentarci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Get.factual (720p)",
@@ -5432,7 +5432,7 @@
   {
     "channel": "Investigation Discovery Latin America (1080p)",
     "group": "06 Dokumentarci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Investigation Discovery Latin America South",
@@ -5562,7 +5562,7 @@
   {
     "channel": "Midpen Media Center Channel 28 (720p)",
     "group": "06 Dokumentarci",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Monroe Community Media Education Channel (1920p)",
@@ -5592,7 +5592,7 @@
   {
     "channel": "NatureTime BR (720p)",
     "group": "06 Dokumentarci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "NatureTime ES (1080p)",
@@ -5607,7 +5607,7 @@
   {
     "channel": "NatureTime LATAM (684p)",
     "group": "06 Dokumentarci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "NatureTime UK (1080p)",
@@ -5827,12 +5827,12 @@
   {
     "channel": "Pluto TV Paranormal CA",
     "group": "06 Dokumentarci",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV PetrolHeads",
     "group": "06 Dokumentarci",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Policial",
@@ -5847,12 +5847,12 @@
   {
     "channel": "Pluto TV Space (Germany)",
     "group": "06 Dokumentarci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Space (Germany) GB",
     "group": "06 Dokumentarci",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Turbo",
@@ -5862,7 +5862,7 @@
   {
     "channel": "Pluto TV Varldskrigen",
     "group": "06 Dokumentarci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Verdenskrigene",
@@ -5872,7 +5872,7 @@
   {
     "channel": "Pluto TV Verdenskrigene NO",
     "group": "06 Dokumentarci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Vida Real",
@@ -5892,7 +5892,7 @@
   {
     "channel": "Pronto-socorro: Historias De Emergencia",
     "group": "06 Dokumentarci",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "PSD TV (720p)",
@@ -5942,7 +5942,7 @@
   {
     "channel": "Smithsonian Channel Pluto TV LatAm",
     "group": "06 Dokumentarci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Smithsonian Channel Selects",
@@ -5952,7 +5952,7 @@
   {
     "channel": "Spike Pluto TV",
     "group": "06 Dokumentarci",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "St Lucie Public Schools",
@@ -6002,7 +6002,7 @@
   {
     "channel": "Vyas Channel (576p)",
     "group": "06 Dokumentarci",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "WaterBear (1080p)",
@@ -6057,7 +6057,7 @@
   {
     "channel": "30A Luxe Life Discovered",
     "group": "07 Moda i lifestyle",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "9Life (720p) [Geo-blocked]",
@@ -6107,12 +6107,12 @@
   {
     "channel": "Bravo (720p)",
     "group": "07 Moda i lifestyle",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Buying Blind Denmark",
     "group": "07 Moda i lifestyle",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "CinePride (720p)",
@@ -6242,7 +6242,7 @@
   {
     "channel": "MasterChef Danmarks storste madtalenter",
     "group": "07 Moda i lifestyle",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Med kniven for struben",
@@ -6387,7 +6387,7 @@
   {
     "channel": "TLC Latin America (1080p)",
     "group": "07 Moda i lifestyle",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "TLC Latin America Brazil (720p)",
@@ -6607,7 +6607,7 @@
   {
     "channel": "BBC Travel",
     "group": "09 Putovanja",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Beach TV Florida & Alabama (720p)",
@@ -6942,7 +6942,7 @@
   {
     "channel": "Bellator MMA",
     "group": "10 Sport",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Big Ten Network (720p)",
@@ -7207,7 +7207,7 @@
   {
     "channel": "FightBox Rossiya",
     "group": "10 Sport",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "FITE 24/7 (1080p)",
@@ -7432,7 +7432,7 @@
   {
     "channel": "PFL MMA (720p)",
     "group": "10 Sport",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "PGA Tour (1080p)",
@@ -7452,7 +7452,7 @@
   {
     "channel": "Pluto TV Competition",
     "group": "10 Sport",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Deportes",
@@ -7462,17 +7462,17 @@
   {
     "channel": "Pluto TV E-Sports",
     "group": "10 Sport",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pluto TV Esportes",
     "group": "10 Sport",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Handboll Highlights",
     "group": "10 Sport",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Handboll Live",
@@ -7512,12 +7512,12 @@
   {
     "channel": "Pluto TV Sport (Sweden) NO",
     "group": "10 Sport",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "PokerGo",
     "group": "10 Sport",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Premier Sports (1080p)",
@@ -7557,7 +7557,7 @@
   {
     "channel": "Rally TV (1080p)",
     "group": "10 Sport",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Real Madrid TV English",
@@ -7637,7 +7637,7 @@
   {
     "channel": "Star Sports Khel (1080p)",
     "group": "10 Sport",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Strongman (720p)",
@@ -7652,7 +7652,7 @@
   {
     "channel": "Strongman UK (720p)",
     "group": "10 Sport",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Swerve Combat (1080p)",
@@ -7677,7 +7677,7 @@
   {
     "channel": "talkSPORT (1080p)",
     "group": "10 Sport",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "TAP Sports (1080p) [Geo-blocked]",
@@ -7877,7 +7877,7 @@
   {
     "channel": "Pluto TV Cars",
     "group": "11 Auto i tehnologija",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Pluto TV Cars CA",
@@ -7897,7 +7897,7 @@
   {
     "channel": "Pluto TV Motor (Sweden) NO",
     "group": "11 Auto i tehnologija",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "PowerNation TV (1080p)",
@@ -7967,7 +7967,7 @@
   {
     "channel": "A&E Latin America Brazil (720p)",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "ABC TV Plus (720p)",
@@ -8012,7 +8012,7 @@
   {
     "channel": "America's Next Top Model CA",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "American Crime Channel (720p)",
@@ -8142,12 +8142,12 @@
   {
     "channel": "Best of MTV NO",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Best of Paradise Hotel: Finalveckan",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Best of Paradise Hotel: Kyssar & karlek",
@@ -8162,7 +8162,7 @@
   {
     "channel": "Best of Paradise Hotel: Skolveckan",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Best of The Drew Barrymore Show",
@@ -8197,7 +8197,7 @@
   {
     "channel": "Big Brother",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Blaze (576p) [Geo-blocked]",
@@ -8232,7 +8232,7 @@
   {
     "channel": "Buzzr (1080p)",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "BYU TV (1080p)",
@@ -8247,7 +8247,7 @@
   {
     "channel": "Camp Kulinaris NO",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Canela TV (1080p)",
@@ -8257,7 +8257,7 @@
   {
     "channel": "Car Chase (720p)",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "CBS en espanol",
@@ -8462,12 +8462,12 @@
   {
     "channel": "For laekker til love",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Forsidefruer",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "FORT TV (480p)",
@@ -8552,7 +8552,7 @@
   {
     "channel": "Geordie Shore (Sweden) DK",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Geordie Shore (Sweden) NO",
@@ -8627,7 +8627,7 @@
   {
     "channel": "Hot Bench (720p)",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Il Banco dei Pugni",
@@ -8762,12 +8762,12 @@
   {
     "channel": "Lifetime Latin America Mexico (1080p)",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Live Music",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Logo Pluto TV",
@@ -8902,7 +8902,7 @@
   {
     "channel": "MTV Catfish",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "MTV Catfish BR (720p)",
@@ -8912,7 +8912,7 @@
   {
     "channel": "MTV Catfish LatAm (720p)",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "MTV Con Mi Ex",
@@ -8977,12 +8977,12 @@
   {
     "channel": "MTV Pluto TV LatAm (720p)",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "MTV Reality (720p)",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "MTV Reality CA",
@@ -9022,7 +9022,7 @@
   {
     "channel": "MTV The Hills",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "MTV The Hills DK",
@@ -9097,7 +9097,7 @@
   {
     "channel": "Paradise DK",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Paradise Hotel",
@@ -9122,12 +9122,12 @@
   {
     "channel": "Paranormal State",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pasiones Latin America (1080p)",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Pasiones Latin America HD (1080p)",
@@ -9187,7 +9187,7 @@
   {
     "channel": "Pluto TV Retro",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Popstar! TV (1080p) [Not 24/7]",
@@ -9262,7 +9262,7 @@
   {
     "channel": "RTNB Divertissement",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Shabakeh 7",
@@ -9317,7 +9317,7 @@
   {
     "channel": "Stories by AMC (1080p)",
     "group": "12 Zabava",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Svenska Hollywoodfruar",
@@ -9397,7 +9397,7 @@
   {
     "channel": "The Pet Collective India (720p)",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "The Pet Collective Italy (720p)",
@@ -9427,7 +9427,7 @@
   {
     "channel": "The Pet Collective UK (720p)",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "The Price Is Right",
@@ -9562,7 +9562,7 @@
   {
     "channel": "XPTV2 (720p)",
     "group": "12 Zabava",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Y'a que la verite qui compte",
@@ -9637,7 +9637,7 @@
   {
     "channel": "Anime x HIDIVE",
     "group": "13 Djecji",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Aniplus Asia (720p) [Geo-blocked]",
@@ -9652,7 +9652,7 @@
   {
     "channel": "Avatar: La Leyenda de Aang",
     "group": "13 Djecji",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Baby Shark TV (1080p)",
@@ -9882,7 +9882,7 @@
   {
     "channel": "Crunchyroll (720p)",
     "group": "13 Djecji",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Cula4 (576p) [Not 24/7]",
@@ -9937,7 +9937,7 @@
   {
     "channel": "Disney Channel EMEA (576p)",
     "group": "13 Djecji",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Disney Channel Scandinavia (360p)",
@@ -10002,7 +10002,7 @@
   {
     "channel": "Forever Kids",
     "group": "13 Djecji",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Free Stuff (576p) [Not 24/7]",
@@ -10127,7 +10127,7 @@
   {
     "channel": "MBC 3 USA (1080p) [Geo-blocked]",
     "group": "13 Djecji",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "MCN6 Music Channel (1080p) [Not 24/7]",
@@ -10142,7 +10142,7 @@
   {
     "channel": "Minika Go (720p)",
     "group": "13 Djecji",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Minimax (Romania) (576i)",
@@ -10197,7 +10197,7 @@
   {
     "channel": "Naruto Germany (720p)",
     "group": "13 Djecji",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Naruto Shippuden",
@@ -10207,7 +10207,7 @@
   {
     "channel": "Nick Jr Club [Geo-blocked]",
     "group": "13 Djecji",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Nick Jr. (Bulgaria) (1080p)",
@@ -10392,12 +10392,12 @@
   {
     "channel": "NickToons 90s [Geo-blocked]",
     "group": "13 Djecji",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "NickToons [Geo-blocked]",
     "group": "13 Djecji",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Nicktoons Arabia (1080i)",
@@ -10447,7 +10447,7 @@
   {
     "channel": "One Piece LatAm",
     "group": "13 Djecji",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "One Piece Spain",
@@ -10702,17 +10702,17 @@
   {
     "channel": "Toon Time (576p)",
     "group": "13 Djecji",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Toonami Aftermath (480p)",
     "group": "13 Djecji",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Toonami Aftermath West (480p)",
     "group": "13 Djecji",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Tooncast (1080p)",
@@ -10737,17 +10737,17 @@
   {
     "channel": "Totally Turtles",
     "group": "13 Djecji",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Totally Turtles CA (720p)",
     "group": "13 Djecji",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Turma da Monica (720p)",
     "group": "13 Djecji",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "TVCARiB Kids & Teens (720p) [Not 24/7]",
@@ -10772,7 +10772,7 @@
   {
     "channel": "Watch it KID! (720p)",
     "group": "13 Djecji",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Yu-Gi-Oh! (1080p)",
@@ -11067,7 +11067,7 @@
   {
     "channel": "Karaoke Channel",
     "group": "14 Glazba",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "La Que Buena Atlanta",
@@ -11102,7 +11102,7 @@
   {
     "channel": "Metaleitor TV",
     "group": "14 Glazba",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Mezzo (1080p)",
@@ -11117,7 +11117,7 @@
   {
     "channel": "Mi Musica Popular (1080p)",
     "group": "14 Glazba",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Mi Musica Reggaeton (1080p)",
@@ -11147,17 +11147,17 @@
   {
     "channel": "MTV Biggest Pop BR (1080p)",
     "group": "14 Glazba",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "MTV Biggest Pop CA (1080p)",
     "group": "14 Glazba",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "MTV Biggest Pop LatAm (1080p)",
     "group": "14 Glazba",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "MTV Classic BR (720p)",
@@ -11242,7 +11242,7 @@
   {
     "channel": "NEW K-POP (1080p)",
     "group": "14 Glazba",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Now 70s (720p)",
@@ -11527,7 +11527,7 @@
   {
     "channel": "That's 70s (720p)",
     "group": "14 Glazba",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "That's 80s (720p)",
@@ -11947,7 +11947,7 @@
   {
     "channel": "ABP News (1080p)",
     "group": "15 Vijesti",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "ACN TV",
@@ -12007,7 +12007,7 @@
   {
     "channel": "America's Voice News (720p)",
     "group": "15 Vijesti",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Ameritrade (1080p) [Not 24/7]",
@@ -12027,7 +12027,7 @@
   {
     "channel": "Arirang TV (1080p)",
     "group": "15 Vijesti",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "Arirang TV HD (1080p)",
@@ -12227,7 +12227,7 @@
   {
     "channel": "CBS News 24/7 (720p)",
     "group": "15 Vijesti",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "CBS News 24/7 (CBS News 24/7)",
@@ -12517,7 +12517,7 @@
   {
     "channel": "DW Russian (1080p)",
     "group": "15 Vijesti",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "EAC News TV",
@@ -12752,7 +12752,7 @@
   {
     "channel": "Galaxy TV",
     "group": "15 Vijesti",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "GB News",
@@ -12832,7 +12832,7 @@
   {
     "channel": "i24NEWS English World (1080p)",
     "group": "15 Vijesti",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "Ici RDI (720p)",
@@ -13202,7 +13202,7 @@
   {
     "channel": "Prudent Media (1080p)",
     "group": "15 Vijesti",
-    "status": "failed_or_geo_restricted"
+    "status": "decoded_10s"
   },
   {
     "channel": "PSM News",
@@ -13477,7 +13477,7 @@
   {
     "channel": "WION (1080p)",
     "group": "15 Vijesti",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "WION Ⓨ",
@@ -13557,7 +13557,7 @@
   {
     "channel": "ABC KITV (720p)",
     "group": "16 Ostali opci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "ABC KIVI-TV (1080p)",
@@ -14112,7 +14112,7 @@
   {
     "channel": "CBS WDEF-TV (720p)",
     "group": "16 Ostali opci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "CBS WFSB (1080p) [Geo-blocked]",
@@ -14287,7 +14287,7 @@
   {
     "channel": "NBC WKYC (1080p)",
     "group": "16 Ostali opci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "NBC WMAQ-TV (1080p)",
@@ -14302,7 +14302,7 @@
   {
     "channel": "NBC WMGT-TV (720p)",
     "group": "16 Ostali opci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "NBC WNYT (1080p)",
@@ -14332,7 +14332,7 @@
   {
     "channel": "NBC WTVJ (1080p)",
     "group": "16 Ostali opci",
-    "status": "decoded_10s"
+    "status": "failed_or_geo_restricted"
   },
   {
     "channel": "NBC WVIT (1080p)",
