@@ -96,8 +96,8 @@
   },
   {
     "target": "OTV",
-    "status": "published",
-    "candidates": 3
+    "status": "no_eligible_source",
+    "candidates": 0
   },
   {
     "target": "TV Zapad",
@@ -106,7 +106,7 @@
   },
   {
     "target": "Libertas TV",
-    "status": "published",
+    "status": "failed_test",
     "candidates": 2
   },
   {
@@ -176,8 +176,8 @@
   },
   {
     "target": "RTS 1",
-    "status": "failed_test",
-    "candidates": 1
+    "status": "no_eligible_source",
+    "candidates": 0
   },
   {
     "target": "RTS 2",
@@ -246,8 +246,8 @@
   },
   {
     "target": "Fashion TV",
-    "status": "failed_test",
-    "candidates": 1
+    "status": "no_eligible_source",
+    "candidates": 0
   },
   {
     "target": "Travelxp",
@@ -261,8 +261,8 @@
   },
   {
     "target": "Food Network",
-    "status": "published",
-    "candidates": 2
+    "status": "no_eligible_source",
+    "candidates": 0
   },
   {
     "target": "Kitchen TV",
@@ -351,8 +351,8 @@
   },
   {
     "target": "HGTV",
-    "status": "published",
-    "candidates": 2
+    "status": "no_eligible_source",
+    "candidates": 0
   },
   {
     "target": "Motorvision TV",
