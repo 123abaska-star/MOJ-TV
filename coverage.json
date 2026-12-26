@@ -152,7 +152,7 @@
   {
     "target": "BHT 1",
     "status": "failed_test",
-    "candidates": 2
+    "candidates": 1
   },
   {
     "target": "FTV",
@@ -171,8 +171,8 @@
   },
   {
     "target": "RTV BN",
-    "status": "published",
-    "candidates": 1
+    "status": "no_eligible_source",
+    "candidates": 0
   },
   {
     "target": "RTS 1",
@@ -211,8 +211,8 @@
   },
   {
     "target": "Euronews",
-    "status": "failed_test",
-    "candidates": 1
+    "status": "no_eligible_source",
+    "candidates": 0
   },
   {
     "target": "DW",
@@ -222,17 +222,17 @@
   {
     "target": "France 24",
     "status": "failed_test",
-    "candidates": 2
+    "candidates": 1
   },
   {
     "target": "Sky News",
     "status": "published",
-    "candidates": 2
+    "candidates": 1
   },
   {
     "target": "CNBC",
-    "status": "failed_test",
-    "candidates": 1
+    "status": "no_eligible_source",
+    "candidates": 0
   },
   {
     "target": "CNN",
